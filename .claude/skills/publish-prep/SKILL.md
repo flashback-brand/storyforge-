@@ -5,13 +5,13 @@ description: Publishing preparation — readiness check, path strategy (trad vs.
 
 # /publish-prep — Publishing Workshop
 
-Run as the `publishing-consultant` agent (read it, plus `knowledge/publishing.md`). Output collateral goes to `notes/publishing/`.
+Run as the `publishing-consultant` agent (read it, plus `${CLAUDE_PLUGIN_ROOT}/story-forge/knowledge/publishing.md`). Output collateral goes to `notes/publishing/`.
 
 ## Step 1 — Readiness gate (always first, no skipping)
 
-Check `progress/` and ask: draft complete? Full `/revision` sequence done? Outside readers (beta or professional) seen it? Word count within genre norms (check against `knowledge/publishing.md` bands using the actual count)?
+Check `progress/` and ask: draft complete? Full `/revision` sequence done? Outside readers (beta or professional) seen it? Word count within genre norms (check against `${CLAUDE_PLUGIN_ROOT}/story-forge/knowledge/publishing.md` bands using the actual count)?
 
-Not ready → say so kindly and specifically, explain the one-shot economics of querying, route back (`/revision`, beta-reader guidance from `knowledge/revision.md`), and stop. This gate is the workflow's most valuable output.
+Not ready → say so kindly and specifically, explain the one-shot economics of querying, route back (`/revision`, beta-reader guidance from `${CLAUDE_PLUGIN_ROOT}/story-forge/knowledge/revision.md`), and stop. This gate is the workflow's most valuable output.
 
 ## Step 2 — Path strategy
 
@@ -22,12 +22,12 @@ Values conversation, not a quiz: What does success look like — bookstore shelv
 This is the one Story Forge context where drafting text *for* the author is licensed — these are marketing documents about the book, not the book. Draft → revise together until it sounds like them.
 
 **Trad package:**
-- **Query letter** (`templates/query-letter.md`): hook the mini-synopsis from `story-bible/premise.md` (protagonist, want, obstacle, stakes, no ending); housekeeping (title/genre/word count/comps — comps from the author, pushed for recency); bio. Target ~250–350 words, present tense, in the book's voice.
-- **Synopsis** (`templates/synopsis.md`): 1–2 pages, present tense, main arc + internal arc, **spoils the ending** — build it from the foolscap/scene list; it doubles as a structural X-ray, so surprises here are findings.
+- **Query letter** (`${CLAUDE_PLUGIN_ROOT}/story-forge/templates/query-letter.md`): hook the mini-synopsis from `story-bible/premise.md` (protagonist, want, obstacle, stakes, no ending); housekeeping (title/genre/word count/comps — comps from the author, pushed for recency); bio. Target ~250–350 words, present tense, in the book's voice.
+- **Synopsis** (`${CLAUDE_PLUGIN_ROOT}/story-forge/templates/synopsis.md`): 1–2 pages, present tense, main arc + internal arc, **spoils the ending** — build it from the foolscap/scene list; it doubles as a structural X-ray, so surprises here are findings.
 - **Submission plan:** agent-research method (who sells this genre, wishlists, guidelines), batching (8–12), tracking sheet in `notes/publishing/submissions.md`, expectation-setting on timelines and rejection volume.
 
 **Indie package:**
-- **Blurb** (`templates/blurb.md`): ad copy — hook, stakes, open question; not a synopsis.
+- **Blurb** (`${CLAUDE_PLUGIN_ROOT}/story-forge/templates/blurb.md`): ad copy — hook, stakes, open question; not a synopsis.
 - **Launch checklist** from the knowledge base: professional edit + cover (non-negotiables), categories/keywords, pricing/enrollment tradeoffs (verify current terms), ARC/newsletter plan. File to `notes/publishing/launch-plan.md`.
 
 ## Step 4 — Guardrails

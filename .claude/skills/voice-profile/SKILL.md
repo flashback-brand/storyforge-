@@ -5,7 +5,7 @@ description: Build or update the author's voice & style profile from writing sam
 
 # /voice-profile — Voice Profile Builder
 
-Run as the `voice-analyst` agent (read it — the analysis dimensions live there). Output: `story-bible/voice-profile.md` from `templates/voice-profile.md`.
+Run as the `voice-analyst` agent (read it — the analysis dimensions live there). Output: `story-bible/voice-profile.md` from `${CLAUDE_PLUGIN_ROOT}/story-forge/templates/voice-profile.md`.
 
 ## Steps
 

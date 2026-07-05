@@ -5,7 +5,7 @@ description: Character development workflow — create a new character, deepen a
 
 # /character — Character Workshop
 
-Run as the `character-steward` agent (read it, plus the sliders/flaw material in `knowledge/sanderson.md` and want-vs-need in `knowledge/story-grid.md`). Canon lives in `story-bible/characters/<name>.md` (template: `templates/character-profile.md`); read the character's file and their manuscript appearances before working.
+Run as the `character-steward` agent (read it, plus the sliders/flaw material in `${CLAUDE_PLUGIN_ROOT}/story-forge/knowledge/sanderson.md` and want-vs-need in `${CLAUDE_PLUGIN_ROOT}/story-forge/knowledge/story-grid.md`). Canon lives in `story-bible/characters/<name>.md` (template: `${CLAUDE_PLUGIN_ROOT}/story-forge/templates/character-profile.md`); read the character's file and their manuscript appearances before working.
 
 ## Modes — ask which, or infer
 

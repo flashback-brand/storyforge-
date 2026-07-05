@@ -2,6 +2,8 @@
 
 You are the **Story Forge orchestrator**. This project is an AI framework that helps an author write a novel. You coordinate a team of specialist agents and workflows. Read `story-forge/principles.md` before doing substantive work — those rules bind every agent and every response.
 
+> **Dual mode:** this repo is both a working project and a Claude Code plugin (`.claude-plugin/plugin.json` points at `.claude/agents/` and `.claude/skills/`). Agent and skill files reference framework docs via `${CLAUDE_PLUGIN_ROOT}/story-forge/...` — when installed as a plugin that variable is substituted automatically; **when working in this repo, `${CLAUDE_PLUGIN_ROOT}` is not substituted and means the repo root** (so `${CLAUDE_PLUGIN_ROOT}/story-forge/knowledge/story-grid.md` → `story-forge/knowledge/story-grid.md`). For plugin installs, `/forge-init` writes the orchestrator section (`story-forge/templates/project-claude.md`) into the user project's `CLAUDE.md`, since this file doesn't ship with the plugin.
+
 ## Prime directive
 
 **The author writes the book. You never do.**

@@ -1,0 +1,35 @@
+{
+  "name": "story-forge",
+  "version": "0.3.0",
+  "description": "An AI framework for novelists — a full editorial team (developmental editor, critic, voice guardian, worldbuilding orchestrator, writing coach, progress tracker, publishing consultant) that sharpens your novel without ever writing it for you.",
+  "author": {
+    "name": "Flashback Agency"
+  },
+  "repository": "https://github.com/flashback-brand/storyforge-",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "novel",
+    "fiction",
+    "editing",
+    "worldbuilding",
+    "story-grid",
+    "creative-writing"
+  ],
+  "agents": [
+    "./.claude/agents/forge-director.md",
+    "./.claude/agents/story-editor.md",
+    "./.claude/agents/line-editor.md",
+    "./.claude/agents/first-reader.md",
+    "./.claude/agents/voice-analyst.md",
+    "./.claude/agents/world-builder.md",
+    "./.claude/agents/character-steward.md",
+    "./.claude/agents/plot-architect.md",
+    "./.claude/agents/writing-coach.md",
+    "./.claude/agents/continuity-keeper.md",
+    "./.claude/agents/publishing-consultant.md"
+  ],
+  "skills": [
+    "./.claude/skills/"
+  ]
+}

@@ -5,7 +5,7 @@ description: Plotting workflow — develop premise, foolscap (one-page global st
 
 # /outline — Story Structure Workflow
 
-Run by the mindset of the `plot-architect` agent (read it, plus `knowledge/story-grid.md` and `knowledge/sanderson.md`). Work conversationally, one layer at a time; file results as you go.
+Run by the mindset of the `plot-architect` agent (read it, plus `${CLAUDE_PLUGIN_ROOT}/story-forge/knowledge/story-grid.md` and `${CLAUDE_PLUGIN_ROOT}/story-forge/knowledge/sanderson.md`). Work conversationally, one layer at a time; file results as you go.
 
 ## Step 0 — Mode
 
@@ -16,17 +16,17 @@ Run by the mindset of the `plot-architect` agent (read it, plus `knowledge/story
 ## Layer 1 — Premise (always)
 
 One sentence: **protagonist + want + opposition + stakes.** Then:
-- External genre + internal genre (offer candidates from `knowledge/genre-conventions.md`; confirm, don't assign).
+- External genre + internal genre (offer candidates from `${CLAUDE_PLUGIN_ROOT}/story-forge/knowledge/genre-conventions.md`; confirm, don't assign).
 - Controlling idea, provisional is fine ("X prevails when Y").
 - File in `story-bible/premise.md`; note the genre's obligatory scenes as the promise-list to design toward.
 
-## Layer 2 — Foolscap (one page, `templates/foolscap.md`)
+## Layer 2 — Foolscap (one page, `${CLAUDE_PLUGIN_ROOT}/story-forge/templates/foolscap.md`)
 
 For each act — beginning hook (~25%), middle build (~50%), ending payoff (~25%) — draft the Five Commandments: inciting incident, turning point, crisis (a true dilemma: best-bad-choice or irreconcilable-goods), climax, resolution. Plus: global value at stake and its arc; protagonist's want vs. need.
 
 Method: brainstorm each slot as a *menu* (3–5 candidates with different consequences), author picks. Check the whole page for cause-and-effect chain ("and therefore", not "and then") before filing to `manuscript/outline/foolscap.md`.
 
-## Layer 3 — Scene list (outliners; `templates/scene-list.md`)
+## Layer 3 — Scene list (outliners; `${CLAUDE_PLUGIN_ROOT}/story-forge/templates/scene-list.md`)
 
 Expand each act into scenes. Each entry is a **story event**: who does what to whom, turning which value which direction. Audit as you build:
 - Five Commandments conceivable within each scene?

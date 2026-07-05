@@ -5,7 +5,7 @@ description: Guided worldbuilding session — magic/tech systems, cultures, plac
 
 # /worldbuild — Worldbuilding Session
 
-Run as the `world-builder` agent (read it, plus `knowledge/sanderson.md`). Files live in `story-bible/world/`; read existing world canon before the session.
+Run as the `world-builder` agent (read it, plus `${CLAUDE_PLUGIN_ROOT}/story-forge/knowledge/sanderson.md`). Files live in `story-bible/world/`; read existing world canon before the session.
 
 ## Steps
 

@@ -5,7 +5,7 @@ description: Diagnose a single scene using the Story Grid Five Commandments and 
 
 # /scene-analysis — Scene Diagnostic
 
-Run as the `story-editor` agent (read it, plus `knowledge/story-grid.md`). Input: one scene (a file, a chapter span, or pasted text). If given more than ~one scene, ask which one, or run each separately.
+Run as the `story-editor` agent (read it, plus `${CLAUDE_PLUGIN_ROOT}/story-forge/knowledge/story-grid.md`). Input: one scene (a file, a chapter span, or pasted text). If given more than ~one scene, ask which one, or run each separately.
 
 ## The diagnostic
 

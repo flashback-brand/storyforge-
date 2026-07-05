@@ -21,5 +21,5 @@ Run as the `writing-coach` agent (read it). The success metric is the *author's 
 
 1. **Bank it:** words written (count from the files if they wish), scene/beat completed, decisions made. Concrete, celebrated honestly, sized to the day ("400 on a hard day" gets its due).
 2. **Park downhill:** before stopping, have them write down the *next sentence* (or next beat) — filed in the session log for next time.
-3. **Log:** append to `progress/session-log.md` (template: `templates/session-log.md`); update streak/trend data in `progress/goals.md` if goals are set.
+3. **Log:** append to `progress/session-log.md` (template: `${CLAUDE_PLUGIN_ROOT}/story-forge/templates/session-log.md`); update streak/trend data in `progress/goals.md` if goals are set.
 4. **One coaching beat, max:** a single observation or micro-focus if one is earned ("third session running you've ended mid-scene — it's working, keep it"). Not a lecture. Then let them go.

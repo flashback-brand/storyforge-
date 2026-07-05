@@ -1,0 +1,14 @@
+{
+  "name": "story-forge",
+  "description": "Story Forge — an AI editorial team for writing novels: agents, workflows, craft knowledge, and templates.",
+  "owner": {
+    "name": "Flashback Agency"
+  },
+  "plugins": [
+    {
+      "name": "story-forge",
+      "source": "./",
+      "description": "An AI framework for novelists — a full editorial team that sharpens your novel without ever writing it for you. Run /story-forge:forge-init in your writing project to get started."
+    }
+  ]
+}

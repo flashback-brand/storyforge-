@@ -9,7 +9,7 @@ Data lives in `progress/session-log.md` (per-session entries) and `progress/goal
 
 ## Modes
 
-**Log** (default after work happens): append a session entry (template: `templates/session-log.md`) — date, focus, words added/cut, decisions made, next-sentence parking note. Most skills log automatically; this mode is for manual/offline sessions the author reports.
+**Log** (default after work happens): append a session entry (template: `${CLAUDE_PLUGIN_ROOT}/story-forge/templates/session-log.md`) — date, focus, words added/cut, decisions made, next-sentence parking note. Most skills log automatically; this mode is for manual/offline sessions the author reports.
 
 **Report** ("how am I doing?"): compute from the log and manuscript —
 - Current manuscript word count, and delta since last report.

@@ -32,11 +32,25 @@
 
 ## Quick start
 
-1. Open this project in Claude Code.
-2. Run **`/forge-init`** — the intake wizard meets you wherever you are: a one-line idea, a stack of notes, a half-finished draft, or a complete manuscript ready for revision.
-3. Work however you like:
-   - Just talk. `CLAUDE.md` routes your request to the right specialist.
-   - Or invoke a workflow directly: `/outline`, `/worldbuild`, `/scene-analysis`, `/critique`, `/write-session`, `/progress`, `/publish-prep`...
+### Install as a plugin (recommended)
+
+Story Forge is a Claude Code plugin — install it once and use it in any writing project:
+
+```
+/plugin marketplace add flashback-brand/storyforge-
+/plugin install story-forge@story-forge
+```
+
+Then, in your writing project (new or existing):
+
+1. Run **`/story-forge:forge-init`** — the intake wizard meets you wherever you are: a one-line idea, a stack of notes, a half-finished draft, or a complete manuscript ready for revision. It also installs the orchestrator into your project's `CLAUDE.md` so every future session routes correctly.
+2. Work however you like:
+   - Just talk — requests route to the right specialist.
+   - Or invoke a workflow directly: `/story-forge:outline`, `/story-forge:worldbuild`, `/story-forge:critique`, `/story-forge:write-session`... (plugin skills are namespaced with `story-forge:`).
+
+### Or use this repo directly
+
+Clone it and open it in Claude Code — the agents and skills load from `.claude/`, `CLAUDE.md` orchestrates, and the skills work unnamespaced (`/forge-init`, `/critique`, ...). Good for trying it out or hacking on the framework itself.
 
 ## The skills
 

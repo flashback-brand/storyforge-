@@ -5,7 +5,7 @@ description: Full critique of a chapter, act, or manuscript — reader reactions
 
 # /critique — Critique Workflow
 
-The two-stage feedback pipeline: **experience, then diagnosis** — never the reverse. Scope: whatever the author designates (chapter, act, full manuscript). Output: a critique report (`templates/critique-report.md`) saved to `notes/critiques/`.
+The two-stage feedback pipeline: **experience, then diagnosis** — never the reverse. Scope: whatever the author designates (chapter, act, full manuscript). Output: a critique report (`${CLAUDE_PLUGIN_ROOT}/story-forge/templates/critique-report.md`) saved to `notes/critiques/`.
 
 ## Stage 1 — First read (as `first-reader`)
 
@@ -15,7 +15,7 @@ Read the material *cold* — no bible, no outline (per the `first-reader` agent 
 
 Now read the bible and outline. Analyze:
 1. Six core questions (scaled to scope — full battery for a manuscript, local versions for a chapter).
-2. Genre contract: conventions and obligatory scenes present/absent/fresh (`knowledge/genre-conventions.md`).
+2. Genre contract: conventions and obligatory scenes present/absent/fresh (`${CLAUDE_PLUGIN_ROOT}/story-forge/knowledge/genre-conventions.md`).
 3. Promise/progress/payoff ledger across the scope.
 4. Per-scene: value shifts and Five-Commandment integrity (summary table, not full `/scene-analysis` per scene — recommend that skill for scenes flagged worst).
 5. Character: slider movement and motivation legibility at the diagnosis altitude (loop in `character-steward` findings if significant).
@@ -23,9 +23,9 @@ Now read the bible and outline. Analyze:
 
 ## Stage 3 — The report
 
-Fill `templates/critique-report.md`:
+Fill `${CLAUDE_PLUGIN_ROOT}/story-forge/templates/critique-report.md`:
 - **What's working** — real strengths, specific, first. (These are load-bearing: they tell the author what to protect in revision.)
-- **Findings**, severity-ranked: **[structural]** → **[scene]** → **[page]** — each as: location, reader experience, principle, 2–3 fix directions. Line-level notes are *out of scope* — one paragraph of pattern observations maximum, with a pointer to `line-editor` for later (revision order, `knowledge/revision.md`).
+- **Findings**, severity-ranked: **[structural]** → **[scene]** → **[page]** — each as: location, reader experience, principle, 2–3 fix directions. Line-level notes are *out of scope* — one paragraph of pattern observations maximum, with a pointer to `line-editor` for later (revision order, `${CLAUDE_PLUGIN_ROOT}/story-forge/knowledge/revision.md`).
 - **The one thing:** if the author fixes a single problem, which one moves the book most.
 - **Verdict paragraph:** honest, warm, plain — where this manuscript is in its life, and the recommended next step (`/revision`, `/scene-analysis` on specific scenes, keep drafting, or beta readers).
 
