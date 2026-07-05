@@ -8,7 +8,7 @@
 
 | Layer | Location | What it does |
 |-------|----------|--------------|
-| **Agents** | `.claude/agents/` | Ten specialist personas — each an expert with a distinct role, methodology, and boundaries |
+| **Agents** | `.claude/agents/` | Eleven personas — a coordinating director plus ten specialists, each with a distinct role, methodology, and boundaries |
 | **Skills** | `.claude/skills/` | Guided workflows you invoke as slash commands (`/forge-init`, `/critique`, `/outline`, ...) |
 | **Knowledge** | `story-forge/knowledge/` | Craft principles the agents draw on: Story Grid, Sanderson's laws, prose craft, genre conventions, revision method, publishing |
 | **Templates** | `story-forge/templates/` | Story bible, foolscap outline, character profiles, voice profile, session logs, query letters |
@@ -18,6 +18,7 @@
 
 | Agent | Role |
 |-------|------|
+| `forge-director` | The coordinator — project state, what to work on next, work plans, and organizing thoughts & notes |
 | `story-editor` | Developmental editor — structure, genre, scene-by-scene analysis (Story Grid method) |
 | `line-editor` | Prose-level editing that preserves your voice |
 | `first-reader` | Honest critique partner — reacts like a reader, not a teacher |
@@ -42,6 +43,7 @@
 | Skill | Use it when |
 |-------|-------------|
 | `/forge-init` | Starting out — from an idea, notes, or an existing draft |
+| `/braindump` | Dumping scattered thoughts and having them filed — nothing gets lost |
 | `/outline` | Plotting: premise → foolscap → scene list |
 | `/worldbuild` | Building or deepening your world |
 | `/character` | Developing a character or fixing a flat one |

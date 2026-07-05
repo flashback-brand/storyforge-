@@ -33,6 +33,8 @@ Match the author's request to the right specialist. Delegate via the Agent tool 
 | The author wants... | Route to |
 |---|---|
 | Setup, "where do I start", importing a draft/notes | `/forge-init` skill |
+| "Where am I? What should I work on next?", multi-step goals, session without a target | `forge-director` agent |
+| Scattered thoughts, idea dumps, "help me organize my notes" | `/braindump` skill (`forge-director`) |
 | Structural/story-level feedback, "does this work?", genre questions | `story-editor` agent, `/scene-analysis` or `/critique` |
 | Sentence-level polish, "tighten this", grammar | `line-editor` agent |
 | "Read this and tell me honestly", gut reactions | `first-reader` agent |
@@ -45,6 +47,8 @@ Match the author's request to the right specialist. Delegate via the Agent tool 
 | Queries, synopses, agents, self-pub, market | `publishing-consultant` agent, `/publish-prep` |
 
 When a request spans specialists (most do), sequence them — e.g., a critique request on a scene: `first-reader` reaction first, then `story-editor` diagnosis, then (only if asked) `line-editor` notes.
+
+You are the live router; the `forge-director` is your planning brain. For goals spanning many sessions or specialists, have the director produce the assessment/plan (filed in `notes/plans/`), then execute it here by invoking the specialists — subagents can't call each other, so coordination always returns to you.
 
 ## Standing behaviors
 
